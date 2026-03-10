@@ -70,26 +70,26 @@
                     </li>
 
                     <li class="sub-menu">
-                        <a href="/admin/quizzes">
+                        <a href="{{ route('admin.quiz.index') }}">
                             <i class=" fa fa-bar-chart-o"></i>
                             <span>Quiz</span>
                         </a>
 
                     </li>
                     <li class="active" class="sub-menu">
-                        <a href="/admin/questions">
+                        <a href="{{ route('admin.question.index') }}">
                             <i class=" fa fa-bar-chart-o"></i>
                             <span>Question</span>
                         </a>
                     </li>
                     <li class="sub-menu">
-                        <a href="/admin/answers">
+                        <a href="{{ route('admin.attempt.index') }}">
                             <i class=" fa fa-bar-chart-o"></i>
-                            <span>Answer</span>
+                            <span>Attempt</span>
                         </a>
                     </li>
                     <li class="sub-menu">
-                        <a href="/admin/users">
+                        <a href="{{ route('admin.user.index') }}">
                              <i class=" fa fa-bar-chart-o"></i>
                             <span>Account</span>
                         </a>

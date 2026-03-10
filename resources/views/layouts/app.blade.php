@@ -14,7 +14,7 @@
 
 <body>
     {{-- Header --}}
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    {{-- <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
             <a class="navbar-brand" href="/">Quiz</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -46,6 +46,41 @@
                     @endif
                 </ul>
             </div>
+        </div>
+    </nav> --}}
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">Quiz</a>
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="/">Trang Chủ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/quiz">Bài Kiểm Tra</a>
+                </li>
+                @if (Auth::check())
+                    <li class="nav-item">
+                        <p class="nav-link">{{ Auth::user()->name }}</p>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/logout">Đăng Xuất</a>
+                    </li>
+                @else
+                    <li class="nav-item">
+                        <a class="nav-link" href="/login">Đăng Nhập</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/register">Đăng Ký</a>
+                    </li>
+                @endif
+
+            </ul>
+
         </div>
     </nav>
 

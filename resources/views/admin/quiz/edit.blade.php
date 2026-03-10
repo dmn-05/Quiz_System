@@ -11,7 +11,7 @@
 
                     <div class="content-panel" style="padding:30px">
 
-                        <form action="{{ route('quizzes.update', $quiz->id) }}" method="POST">
+                        <form action="{{ route('admin.quiz.update', $quiz->id) }}" method="POST">
 
                             @csrf
                             @method('PUT')
@@ -45,7 +45,7 @@
                                     <i class="fa fa-save"></i> Cập nhật
                                 </button>
 
-                                <a href="{{ route('quizzes.index') }}" class="btn btn-secondary">
+                                <a href="{{ route('admin.quiz.index') }}" class="btn btn-secondary">
                                     Quay lại
                                 </a>
 

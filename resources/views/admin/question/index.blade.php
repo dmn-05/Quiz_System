@@ -31,12 +31,12 @@
                                         <td>{{ $question->updated_at }}</td>
                                         <td>{{ $question->deleted_at }}</td>
                                         <td>
-                                            <a href="{{ route('question.edit', $question->id) }}"
+                                            <a href="{{ route('admin.question.edit', $question->id) }}"
                                                 class="btn btn-primary btn-xs">
                                                 <i class="fa fa-pencil"></i>
                                             </a>
 
-                                            <form action="{{ route('question.destroy', $question->id) }}" method="POST"
+                                            <form action="{{ route('admin.question.destroy', $question->id) }}" method="POST"
                                                 style="display:inline" onsubmit="return confirm('Bạn có chắc muốn xóa?')">
 
                                                 @csrf

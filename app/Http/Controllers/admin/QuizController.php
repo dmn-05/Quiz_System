@@ -43,7 +43,7 @@ class QuizController extends Controller
       'created_by' => Auth::id() // id admin
     ]);
 
-    return redirect()->route('question.create', $quiz->id);
+    return redirect()->route('admin.question.create', $quiz->id);
   }
   public function edit($id)
   {
@@ -69,7 +69,7 @@ class QuizController extends Controller
       'time_limit' => $request->time_limit
     ]);
 
-    return redirect()->route('quiz.index')
+    return redirect()->route('admin.quiz.index')
       ->with('success', 'Cập nhật quiz thành công');
   }
   public function destroy($id)
@@ -82,7 +82,7 @@ class QuizController extends Controller
 
     $quiz->delete();
 
-    return redirect()->route('quiz.index')
+    return redirect()->route('admin.quiz.index')
       ->with('success', 'Xóa quiz thành công');
   }
 }

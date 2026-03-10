@@ -11,7 +11,7 @@
 
                     <div class="content-panel" style="padding:30px">
 
-                        <form action="{{ route('quizzes.store') }}" method="POST">
+                        <form action="{{ route('admin.quiz.store') }}" method="POST">
 
                             @csrf
 
@@ -42,7 +42,7 @@
                                     <i class="fa fa-save"></i> Tạo Quiz
                                 </button>
 
-                                <a href="{{ route('quizzes.index') }}" class="btn btn-secondary">
+                                <a href="{{ route('admin.quiz.index') }}" class="btn btn-secondary">
                                     Quay lại
                                 </a>
 

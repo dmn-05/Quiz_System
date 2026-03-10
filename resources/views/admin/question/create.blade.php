@@ -12,7 +12,7 @@
                     <div class="content-panel"
                         style="background:#fff;padding:30px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.05);margin:0 15px;">
 
-                        <form action="{{ route('questions.store', $quiz_id) }}" method="POST">
+                        <form action="{{ route('admin.question.store', $quiz_id) }}" method="POST">
                             @csrf
 
                             <div id="questions">

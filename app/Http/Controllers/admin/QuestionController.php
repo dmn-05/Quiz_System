@@ -16,7 +16,7 @@ class QuestionController extends Controller
     }
 
     $questions = Question::all();
-    return view('admin.Question.index', compact('questions'));
+    return view('admin.question.index', compact('questions'));
   }
   public function create($quiz_id)
   {
@@ -46,7 +46,7 @@ class QuestionController extends Controller
 
       }
     }
-    return redirect()->route('quiz.index');
+    return redirect()->route('admin.quiz.index');
   }
   public function edit($id)
   {
@@ -56,7 +56,7 @@ class QuestionController extends Controller
 
     $question = Question::with('answers')->findOrFail($id);
 
-    return view('admin.Question.edit', compact('question'));
+    return view('admin.question.edit', compact('question'));
   }
   public function update(Request $request, $id)
   {
@@ -78,7 +78,7 @@ class QuestionController extends Controller
       ]);
     }
 
-    return redirect()->route('quiz.index')
+    return redirect()->route('admin.quiz.index')
       ->with('success', 'Cập nhật câu hỏi thành công');
   }
   public function destroy($id)

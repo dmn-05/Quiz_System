@@ -8,9 +8,7 @@
                 <div class="col-md-12 mt">
                     <div class="content-panel">
                         <table class="table table-hover">
-                            <h4><i class="fa fa-angle-right"></i>Danh sách Quiz</h4>
-                            <a href="{{ route('quiz.create') }}"
-                                                class="btn btn-success btn-xs" style="margin-left: 20px; height: 30px; font-size: 18px" >Thêm Quiz</a>
+                            <h4><i class="fa fa-angle-right"></i>Danh sách User</h4>
                             <hr>
                             <thead>
                                 <tr>
@@ -23,14 +21,14 @@
                                 </tr>
                             </thead>
                             <tbody>
-                                @foreach ($quizzes as $quiz)
+                                @foreach ($users as $user)
                                     <tr>
-                                        <td>{{ $quiz->id }}</td>
-                                        <td>{{ $quiz->title }}</td>
-                                        <td>{{ $quiz->description }}</td>
-                                        <td>{{ $quiz->time_limit }}</td>
-                                        <td>{{ $quiz->created_by }}</td>
-                                        <td>{{ $quiz->created_at }}</td>
+                                        <td>{{ $user->id }}</td>
+                                        <td>{{ $user->name }}</td>
+                                        <td>{{ $user->email }}</td>
+                                        <td>{{ $user->role }}</td>
+                                        <td>{{ $user->created_at }}</td>
+                                        <td>{{ $user->updated_at }}</td>
                                     </tr>
                                 @endforeach
                             </tbody>

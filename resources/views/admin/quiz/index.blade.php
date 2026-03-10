@@ -9,7 +9,7 @@
                     <div class="content-panel">
                         <table class="table table-hover">
                             <h4><i class="fa fa-angle-right"></i>Danh sách Quiz</h4>
-                            <a href="{{ route('quiz.create') }}"
+                            <a href="{{ route('admin.quiz.create') }}"
                                                 class="btn btn-success btn-xs" style="margin-left: 20px; height: 30px; font-size: 18px" >Thêm Quiz</a>
                             <hr>
                             <thead>
@@ -35,12 +35,12 @@
                                         <td>{{ $quiz->created_at }}</td>
                                         <td>{{ $quiz->updated_at }}</td>
                                         <td>
-                                            <a href="{{ route('question.create', $quiz->id) }}"
+                                            <a href="{{ route('admin.question.create', $quiz->id) }}"
                                                 class="btn btn-success btn-xs"><i class="fa fa-plus"></i></a>
-                                            <a href="{{ route('quiz.edit', $quiz->id) }}" class="btn btn-primary btn-xs">
+                                            <a href="{{ route('admin.quiz.edit', $quiz->id) }}" class="btn btn-primary btn-xs">
                                                 <i class="fa fa-pencil"></i>
                                             </a>
-                                            <form action="{{ route('quiz.destroy', $quiz->id) }}" method="POST"
+                                            <form action="{{ route('admin.quiz.destroy', $quiz->id) }}" method="POST"
                                                 style="display:inline;"
                                                 onsubmit="return confirm('Bạn có chắc muốn xóa quiz này?')">
 

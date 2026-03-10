@@ -69,7 +69,8 @@ class QuizController extends Controller
 
     return view('attempt.result', [
       'score' => $score,
-      'total' => $total
+      'total' => $total,
+      'quiz_id' => $id
     ]);
   }
 

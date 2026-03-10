@@ -11,7 +11,7 @@
 
                     <div class="content-panel" style="padding:30px">
 
-                        <form action="{{ route('question.update', $question->id) }}" method="POST">
+                        <form action="{{ route('admin.question.update', $question->id) }}" method="POST">
 
                             @csrf
                             @method('PUT')
@@ -55,7 +55,7 @@
                                 <i class="fa fa-save"></i> Update
                             </button>
 
-                            <a href="{{ route('quiz.index') }}" class="btn btn-secondary">
+                            <a href="{{ route('admin.quiz.index') }}" class="btn btn-secondary">
                                 Quay lại
                             </a>
 

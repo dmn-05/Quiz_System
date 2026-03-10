@@ -27,12 +27,12 @@ Route::post('/login',[AccountController::class,'login']);
 
 Route::get('/logout',[AccountController::class,'logout']);
 
-Route::get('/quizzes',[QuizController::class,'index']);
-Route::get('/quiz/{id}',[QuizController::class,'show']);
+Route::get('/quiz',[QuizController::class,'index'])->name('quiz.index');
+Route::get('/quiz/{id}',[QuizController::class,'show'])->name('quiz.show');
 
 Route::post('/quiz/{id}/submit',[QuizController::class,'submit'])->name('quiz.submit');
 
-Route::get('/result/{id}',[AttemptController::class,'result']);
+Route::get('/result/{id}',[AttemptController::class,'result'])->name('attempt.result');
 
 Route::prefix('admin')
     ->middleware('web')
